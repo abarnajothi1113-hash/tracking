@@ -1,0 +1,1 @@
+import{at as e}from"./vendor-DRTxzU-j.js";import{t}from"./AuthForm-dz_jbMQ9.js";var n=e();function r(){return(0,n.jsx)(t,{role:`passenger`,title:`Passenger Portal`,subtitle:`Track buses and manage your journeys`})}export{r as default};

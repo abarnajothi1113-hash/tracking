@@ -1,0 +1,1 @@
+import{at as e}from"./vendor-DRTxzU-j.js";import{t}from"./AuthForm-dz_jbMQ9.js";var n=e();function r(){return(0,n.jsx)(t,{role:`driver`,title:`Driver Portal`,subtitle:`Sign in with your Driver ID`,useDriverId:!0})}export{r as default};

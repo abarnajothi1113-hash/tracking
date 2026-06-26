@@ -1,0 +1,1 @@
+import{at as e}from"./vendor-DRTxzU-j.js";import{t}from"./AuthForm-dz_jbMQ9.js";var n=e();function r(){return(0,n.jsx)(t,{role:`admin`,title:`Admin Portal`,subtitle:`Manage SmartBus operations`})}export{r as default};

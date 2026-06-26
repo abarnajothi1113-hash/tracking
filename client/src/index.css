@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f5f3ff;
+  --color-primary-100: #ede9fe;
+  --color-primary-200: #ddd6fe;
+  --color-primary-300: #c4b5fd;
+  --color-primary-400: #a78bfa;
+  --color-primary-500: #8b5cf6;
+  --color-primary-600: #7c3aed;
+  --color-primary-700: #6d28d9;
+  --color-primary-800: #5b21b6;
+  --color-primary-900: #4c1d95;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  html {
+    @apply scroll-smooth overflow-x-hidden;
+  }
+  body {
+    @apply font-sans bg-white text-gray-900 antialiased overflow-x-hidden min-h-screen;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-xl rounded-2xl;
+  }
+  .btn-gradient {
+    @apply bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-semibold rounded-xl px-6 py-3 shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all duration-300 hover:-translate-y-0.5;
+  }
+  .btn-primary {
+    @apply bg-primary-600 text-white font-semibold rounded-xl px-6 py-3 hover:bg-primary-700 transition-all duration-300;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-gray-200 bg-white/80 focus:outline-none focus:ring-2 focus:ring-primary-500/30 focus:border-primary-500 transition-all;
+  }
+  .stat-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-xl rounded-2xl p-6 hover:shadow-2xl transition-all duration-300;
+  }
+  .live-badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-green-100 text-green-700 text-xs font-semibold;
+  }
+  .live-dot {
+    @apply w-2 h-2 rounded-full bg-green-500 animate-pulse;
+  }
+}
+
+/* Leaflet fixes */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  z-index: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4b5fd;
+  border-radius: 3px;
+}
+
+.dark body {
+  background-color: #030712;
+  color: #f3f4f6;
+}
+.dark .glass-card {
+  background-color: rgb(17 24 39 / 0.7);
+  border-color: rgb(55 65 81 / 0.5);
+}
